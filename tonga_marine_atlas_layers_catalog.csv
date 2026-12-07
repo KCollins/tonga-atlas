@@ -1,0 +1,62 @@
+file_name,description
+geonode_fiji_archipelagic_baseline.geojson,Fiji archipelagic maritime baseline boundary intersecting the Tonga bounding box.
+geonode_mhdra_pard_tongatapu_asset_agriculture_2020.geojson,Agricultural assets on Tongatapu from the Multi-Hazard Disaster Risk Assessment / Pacific Risk Data (MHDRA/PARD) program (2020).
+geonode_nz_eez_pol.geojson,New Zealand Exclusive Economic Zone (EEZ) maritime boundary polygon intersecting the Tonga region.
+geonode_pcrafi_12_partner2_to_building_value2024.geojson,PCRAFI building valuation dataset for Tonga (2024).
+geonode_pcrafi_ii_tonga_airport.geojson,PCRAFI II dataset of airport locations and facilities in Tonga.
+geonode_pcrafi_ii_tonga_bridges.geojson,PCRAFI II dataset of bridges across Tonga.
+geonode_pcrafi_ii_tonga_buildings.geojson,PCRAFI II dataset of building footprints/structures across Tonga.
+geonode_pcrafi_ii_tonga_electricity.geojson,PCRAFI II dataset of electricity infrastructure and power assets in Tonga.
+geonode_pcrafi_ii_tonga_ports.geojson,PCRAFI II dataset of ports and maritime terminal facilities in Tonga.
+geonode_pcrafi_ii_tonga_roads.geojson,PCRAFI II dataset of the road network in Tonga.
+geonode_pcrafi_ii_tonga_water.geojson,PCRAFI II dataset of water supply infrastructure in Tonga.
+geonode_pcrafi_to_non_residential_bld_class_2024.geojson,PCRAFI classification of non-residential buildings in Tonga (2024).
+geonode_pcrafi_to_residential_building_class_2024.geojson,PCRAFI classification of residential buildings in Tonga (2024).
+geonode_tonga_high_seas.geojson,High seas maritime zone boundaries adjacent to Tonga's EEZ.
+geonode_tonga_infrastructure_replacement_value2024.geojson,Estimated replacement values for critical infrastructure assets in Tonga (2024).
+geonode_tonga_non_residential_replacement_value2024.geojson,Estimated replacement values for non-residential buildings in Tonga (2024).
+geonode_tonga_residential_replacement_value2024.geojson,Estimated replacement values for residential buildings in Tonga (2024).
+geonode_tonga_territorial_sea_baseline.geojson,Tonga territorial sea maritime baseline boundary.
+geonode_tonga_vector.geojson,General composite vector base layer for Tonga.
+geonode_to_100m_buffer_pol_apr25.geojson,100-meter coastal or shoreline buffer polygon for Tonga (April 2025).
+geonode_to_aiports_2024.geojson,Updated 2024 dataset of airports in Tonga (note original 'aiports' spelling in source).
+geonode_to_airport_values.geojson,Asset valuation data for airport infrastructure in Tonga.
+geonode_to_bathymetric_1979.geojson,Historical bathymetric contours/depth data for Tonga waters (1979).
+geonode_to_bldexp_aggregates.geojson,Aggregated building exposure metrics by administrative/spatial unit in Tonga.
+geonode_to_bldexp_modelled.geojson,Modelled building exposure dataset for disaster risk assessment in Tonga.
+geonode_to_bridge_2024.geojson,Updated 2024 dataset of bridges in Tonga.
+geonode_to_bridge_values.geojson,Asset valuation data for bridges in Tonga.
+geonode_to_buildings.geojson,National building inventory/structures layer for Tonga.
+geonode_to_buildings_verified.geojson,Field-verified or quality-checked building structures in Tonga.
+geonode_to_building_footprints.geojson,Polygon building footprints across Tonga.
+geonode_to_coastline.geojson,Shoreline and coastline vector boundary of Tonga.
+geonode_to_cz_pol_april2022.geojson,Tonga Contiguous Zone (CZ) maritime boundary polygon (April 2022).
+geonode_to_eez_pol.geojson,Tonga Exclusive Economic Zone (EEZ) maritime boundary polygon.
+geonode_to_fuel_facility_2024.geojson,Fuel storage and distribution facilities in Tonga (2024).
+geonode_to_historical_claim.geojson,"Historical maritime boundary or territorial claim layer for Tonga (e.g., 1887 Royal Proclamation)."
+geonode_to_mpas_poly.geojson,Marine Protected Areas (MPAs) and Special Management Areas polygons in Tonga.
+geonode_to_nu.geojson,Maritime boundary/interface layer between Tonga and Niue (NU).
+geonode_to_port_facility_2024.geojson,Updated 2024 dataset of port and maritime facilities in Tonga.
+geonode_to_power_assets_2024.geojson,Point/facility dataset of power generation and substation assets in Tonga (2024).
+geonode_to_power_lines_values.geojson,Asset valuation data for electrical transmission and distribution lines in Tonga.
+geonode_to_power_network_2024.geojson,Electrical power transmission and distribution line network in Tonga (2024).
+geonode_to_power_poles_2024.geojson,Utility power pole locations in Tonga (2024).
+geonode_to_power_poles_values.geojson,Asset valuation data for utility power poles in Tonga.
+geonode_to_rapca_wq_2020.geojson,Water quality monitoring sites/data in Tonga from the RAPCA program (2020).
+geonode_to_roads.geojson,Baseline road network layer for Tonga.
+geonode_to_roads_2024.geojson,Updated 2024 road network layer for Tonga.
+geonode_to_road_values.geojson,Asset valuation data for road segments in Tonga.
+geonode_to_specials.geojson,Special interest features or designated special zones in Tonga.
+geonode_to_special_infrastructure.geojson,Specialized or critical public infrastructure facilities in Tonga.
+geonode_to_telecom_tower_values.geojson,Asset valuation data for telecommunications towers in Tonga.
+geonode_to_tsz_pol_april2022_3832.geojson,"Tonga Territorial Sea Zone (TSZ) polygon (April 2022, projected in EPSG:3832 PDC Mercator)."
+geonode_to_village.geojson,Village boundaries and settlement locations across Tonga.
+geonode_to_village_aal.geojson,Average Annual Loss (AAL) disaster risk metrics aggregated by village in Tonga.
+geonode_to_village_aal_4faefe495f695d0c0bc4dc55c12b56b7.geojson,Duplicate/hashed GeoNode export of village-level Average Annual Loss (AAL) metrics in Tonga.
+geonode_to_village_aal_tc_eq.geojson,Village-level Average Annual Loss (AAL) specifically for Tropical Cyclone (TC) and Earthquake (EQ) hazards.
+geonode_to_village_aal_tc_eq_08e972a3887dfd7208ae2868a43c7404.geojson,Duplicate/hashed GeoNode export of village-level Tropical Cyclone and Earthquake AAL metrics.
+geonode_to_village_bld_rc.geojson,Village-level aggregated building replacement cost (RC) metrics in Tonga.
+geonode_to_village_bld_rc_ff8a166e6202f7f997d52d30d3518641.geojson,Duplicate/hashed GeoNode export of village-level building replacement cost metrics.
+geonode_to_water_assets_2024.geojson,"Point/facility dataset of water supply assets (tanks, pumps, stations) in Tonga (2024)."
+geonode_to_water_network_2024.geojson,Water supply pipeline network in Tonga (2024).
+geonode_village_pacris_tongatapu.geojson,Village boundaries and exposure data for Tongatapu from the Pacific Catastrophe Risk Information System (PaCRIS).
